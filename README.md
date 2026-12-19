@@ -362,8 +362,6 @@ By combining interactive mapping, structured company information, and official r
 
 **Er. Pankaj Kumar**
 
-B.Tech – Computer Science & Engineering
-
 Interested in Full Stack Development, Java, Artificial Intelligence, and building practical technology solutions.
 
 ---
