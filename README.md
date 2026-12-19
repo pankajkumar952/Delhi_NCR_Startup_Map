@@ -1,98 +1,148 @@
-# 🗺️ North India Companies Map
+# 📍 North India Companies Map
 
-### Discover. Explore. Connect. Find Opportunities.
+### Explore Companies. Discover Startups. Find Opportunities.
 
-An interactive, location-based company discovery platform that brings businesses, startups, employers, and career resources across **North India** together in one place.
-
-Explore companies on an interactive map, discover official websites, access employer career portals, and stay informed through a curated company news directory.
-
-Built to make company discovery and career exploration simpler, smarter, and more accessible.
+<p align="center">
+  <a href="https://delhi-ncr-startup-map-phi.vercel.app/">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-00C853?style=for-the-badge" alt="Live Demo"/>
+  </a>
+  <img src="https://img.shields.io/badge/JavaScript-Vanilla-yellow?style=for-the-badge&logo=javascript" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=for-the-badge&logo=vite" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Leaflet-Interactive_Maps-199900?style=for-the-badge&logo=leaflet" alt="Leaflet"/>
+  <img src="https://img.shields.io/badge/Supabase-Authentication-3FCF8E?style=for-the-badge&logo=supabase" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"/>
+</p>
 
 ---
 
-## ✨ Key Features
+## 🌐 Live Demo
 
-### 🗺️ Interactive Company Map
-- Explore companies across nine North Indian regions.
-- Interactive maps powered by Leaflet.
-- Clustered company markers for a cleaner map experience.
-- Search companies by name and explore their locations.
-- Filter companies and browse the complete directory.
+**Explore the application:** 
+
+### 👉 [North India Companies Map – Live Website](https://delhi-ncr-startup-map-phi.vercel.app/)
+
+Discover companies, explore startup locations, access official career portals, and browse company-related news through an interactive map and directory.
+
+---
+
+## 📖 About The Project
+
+**North India Companies Map** is an interactive company discovery and career exploration platform designed to bring North India's startup ecosystem and business landscape together in one place.
+
+The platform combines interactive geographical mapping, curated company information, official employer websites, career resources, and company-related news into a single user-friendly experience.
+
+Instead of searching across multiple websites, users can explore companies geographically, discover business hubs, filter organizations, and navigate directly to official employer career pages.
+
+The project focuses on making company discovery and career exploration easier, more organized, and more accessible.
+
+---
+
+## ✨ Features
+
+### 🗺️ Interactive Company Discovery
+- Interactive geographical map powered by Leaflet.
+- Clustered markers for organized company visualization.
+- Search companies by name and relevant keywords.
+- Filter companies based on available information.
+- Switch between map and grid views.
+- Explore companies through an organized directory.
 
 ### 🏢 Company Directory
-- Curated company and startup listings.
-- Company profiles with available details.
-- Direct links to official company websites.
-- Official employer career-page links.
-- Location-based company discovery.
+- Curated startup and company profiles.
+- Company website links.
+- Company locations and business information where available.
+- Founder, sector, stage, and team information where available.
+- Direct access to official company websites.
 
 ### 💼 Careers Finder
-- Access **21 curated employer career portals** across Delhi NCR and North India.
-- Explore official recruitment and career pages.
-- Discover employers using profile-based focus filters.
-- Navigate directly to company-controlled job listings.
+- 21 curated employer career portals across Delhi NCR and North India.
+- Direct links to official recruitment websites.
+- Employer focus filters for different professional profiles.
+- Easy access to company-controlled job listings.
 
-**Important:** The platform links to official employer portals rather than displaying unverified job vacancies. Actual openings, eligibility, and location availability are determined by each employer.
+**Note:** Career portal counts represent employer websites, not actual job vacancies. The platform does not claim that a particular employer currently has an opening or verifies specific role categories through its focus filters.
 
 ### 📰 Company News
-- Dedicated news section.
-- Curated company-related updates.
-- Organized news dataset for easy maintenance.
+- Dedicated company news section.
+- Curated industry and startup updates.
+- Structured news dataset.
+- Easy-to-maintain news records.
 
-### 🔐 Authentication System
-Powered by Supabase Authentication.
+### 🔐 User Authentication
+Integrated with Supabase Authentication.
 
 - Email and password registration.
-- Secure user login.
-- Persistent authentication sessions.
-- Sign out functionality.
-- Optional Google OAuth authentication.
+- Secure login and logout.
+- Persistent user sessions.
+- Optional Google OAuth.
+- Authentication-based user experience.
 
-### 📱 Responsive User Interface
-- Desktop-friendly dashboard.
+### 📌 Startup Submission
+- Submit a company for consideration.
+- Provide company website and description.
+- Optionally submit official careers links.
+- Include company stage and contact information.
+
+### 📢 Startup Promotion
+- Startup promotion interface.
+- Example sponsored placement options.
+- Company and promotional post details.
+
+*Submission and promotion interfaces are frontend demonstrations and do not currently persist data or process payments.*
+
+### 📩 Job Alerts
+- Job alert signup interface.
+- Career discovery-oriented user experience.
+
+*Alert signups are currently frontend demonstrations and are not saved to a backend.*
+
+### 📱 Responsive Design
+- Desktop-friendly interface.
 - Mobile-responsive layouts.
-- Clean navigation and accessible content.
-- Optimized company discovery experience.
+- Organized navigation.
+- User-friendly company browsing experience.
 
 ---
 
 ## 🌍 Regions Covered
 
-Explore companies across these nine North Indian regions:
+The platform is designed to cover nine North Indian regions:
 
 | Region | Coverage |
 |---|---|
 | Delhi | Delhi |
-| Haryana | Gurugram, Faridabad and other areas |
-| Punjab | Major cities and business locations |
-| Uttar Pradesh | Major cities and business locations |
-| Rajasthan | Major cities and business locations |
-| Himachal Pradesh | Major cities and business locations |
-| Uttarakhand | Major cities and business locations |
+| Haryana | Gurugram, Faridabad and more |
+| Punjab | Major business locations |
+| Uttar Pradesh | Major business locations |
+| Rajasthan | Major business locations |
+| Himachal Pradesh | Major business locations |
+| Uttarakhand | Major business locations |
 | Chandigarh | Chandigarh |
-| Jammu & Kashmir | Major cities and business locations |
+| Jammu & Kashmir | Major business locations |
 
-*The dataset is curated and continuously maintainable, not an exhaustive company registry.*
+*The company database is curated and is not an exhaustive registry of all businesses in these regions.*
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
+| Technology | Usage |
 |---|---|
 | HTML5 | Application structure |
-| CSS3 | Styling and responsive layouts |
-| JavaScript (Vanilla) | Application logic and interactions |
-| Vite | Development server and build tooling |
-| Leaflet.js | Interactive mapping |
-| Supabase Auth | User registration and authentication |
-| JavaScript Data Modules | Company, news and careers datasets |
-| JSON | Human-readable companion datasets |
-| npm | Dependency management |
+| CSS3 | Styling and responsive UI |
+| JavaScript | Frontend functionality |
+| Vite | Development and build tooling |
+| Leaflet.js | Interactive maps |
+| Supabase | Authentication and sessions |
+| JSON | Companion data storage |
+| npm | Package management |
+| Vercel | Cloud deployment |
 
 ---
 
-## 📂 Project Structure
+## 🏗️ Project Architecture
+
+The application uses a lightweight frontend architecture with JavaScript-based runtime datasets.
 
 ```text
 North-India-Companies-Map/
@@ -122,22 +172,59 @@ North-India-Companies-Map/
 └── README.md
 ```
 
+### Data Management
+
+The application loads JavaScript datasets directly into the page.
+
+**Company dataset**
+
+`data/companies.js`
+
+Exposes:
+
+```javascript
+window.STARTUP_COMPANIES
+```
+
+**News dataset**
+
+`data/news.js`
+
+Exposes:
+
+```javascript
+window.STARTUP_NEWS
+```
+
+**Career dataset**
+
+`data/careers.js`
+
+Contains selected employer career-page mappings.
+
+**JSON companion datasets**
+
+- `data/companies.json`
+- `data/news.json`
+
+These files are maintained as human-readable companion datasets and are not fetched by the browser at runtime.
+
+Keep the JavaScript and JSON datasets synchronized when modifying company or news records.
+
 ---
 
-## 🚀 Getting Started
+## 🚀 Installation & Local Setup
 
-Follow these steps to run the project locally.
+### Prerequisites
 
-### 1. Prerequisites
-
-Make sure you have installed:
+Install the following:
 
 - Node.js 20.19+ or 22.12+
 - npm
-- A code editor such as Visual Studio Code
-- A Supabase account (for real authentication)
+- Visual Studio Code (recommended)
+- Supabase account (for authentication)
 
-### 2. Clone the Repository
+### Step 1: Clone Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
@@ -147,56 +234,52 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd North-India-Companies-Map
 ```
 
-### 3. Install Dependencies
+### Step 2: Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Configure Environment Variables
+### Step 3: Configure Environment Variables
 
-Create a `.env` file in the project root.
+Create a `.env` file in the root directory.
 
-Copy the configuration from `.env.example`:
+Add your Supabase project credentials:
 
 ```env
 VITE_SUPABASE_URL=https://your-project.supabase.co
 VITE_SUPABASE_ANON_KEY=your-public-anon-or-publishable-key
 ```
 
-Replace the placeholder values with your Supabase project credentials.
+Replace the placeholder values with your actual Supabase credentials.
 
-**Security Notice:**
-- Use only the public anon/publishable key in browser-facing environment variables.
-- Never expose your Supabase service-role key or other private credentials.
-- Keep your `.env` file out of GitHub.
+**Security:**
+- Never upload `.env` to GitHub.
+- Never expose your Supabase service-role key.
+- Use only public anon/publishable credentials in frontend environment variables.
 
-### 5. Configure Supabase Authentication
+### Step 4: Configure Supabase
 
-In your Supabase dashboard:
-
-1. Open Authentication.
+1. Open your Supabase dashboard.
 2. Enable Email authentication.
 3. Configure your Site URL.
-4. Add your local development URL to the redirect URL allowlist:
+4. Add the local development URL to the redirect allowlist.
 
 ```text
 http://localhost:5174
 ```
 
-5. For Google login, enable the Google provider and configure its OAuth credentials and callback URL.
+For Google authentication, enable the Google provider and configure the OAuth client credentials and callback URL in Supabase.
 
-Use the actual Vite port if it selects a different one.
-
-### 6. Start the Development Server
+### Step 5: Start Development Server
 
 ```bash
 npm start
 ```
 
-Open the URL displayed in your terminal.
+Open the local URL provided by Vite.
 
-Default local URL:
+Default:
 
 ```text
 http://localhost:5174
@@ -206,43 +289,45 @@ http://localhost:5174
 
 ## 🧪 Testing & Production Build
 
-### Run Authentication Tests
+Run authentication unit tests:
 
 ```bash
 npm test
 ```
 
-Runs the authentication service unit tests.
-
-### Create Production Build
+Create the production build:
 
 ```bash
 npm run build
 ```
 
-The optimized production files will be generated inside:
-
-```text
-dist/
-```
-
-### Preview Production Build
+Preview the production build:
 
 ```bash
 npm run preview
 ```
 
-**Note:** Automated end-to-end browser testing is not currently included. The existing test suite covers the Supabase authentication wrapper.
+The production-ready static files are generated in:
+
+```text
+dist/
+```
+
+**Testing note:** The current test suite covers the Supabase authentication wrapper. Automated end-to-end browser testing is not currently included.
 
 ---
 
-## ☁️ Deployment with Vercel
+## ☁️ Deployment – Vercel
 
-The project supports static deployment using Vercel.
+The application is deployed using Vercel.
 
-### Deployment Configuration
+**Live URL:**
 
-| Setting | Value |
+https://delhi-ncr-startup-map-phi.vercel.app/
+
+### Vercel Configuration
+
+| Configuration | Value |
 |---|---|
 | Framework | Vite |
 | Build Command | `npm run build` |
@@ -251,138 +336,92 @@ The project supports static deployment using Vercel.
 
 ### Environment Variables
 
-Add the following variables in Vercel:
+Configure these variables in Vercel Project Settings:
 
 ```env
 VITE_SUPABASE_URL
 VITE_SUPABASE_ANON_KEY
 ```
 
-Configure them for Preview and Production environments, then redeploy.
+Add them to Preview and Production environments.
 
-Update your Supabase Site URL and redirect allowlist with your production domain.
-
----
-
-## 📊 Data Architecture
-
-The application uses JavaScript datasets as its runtime data source.
-
-### Company Data
-`data/companies.js`
-
-Exposes:
-
-```javascript
-window.STARTUP_COMPANIES
-```
-
-### News Data
-`data/news.js`
-
-Exposes:
-
-```javascript
-window.STARTUP_NEWS
-```
-
-### Careers Data
-`data/careers.js`
-
-Contains selected employer career-page mappings for the careers finder.
-
-### JSON Companion Files
-
-```text
-data/companies.json
-data/news.json
-```
-
-These files are maintained as human-readable companion datasets.
-
-**Important implementation details:**
-- The browser does not fetch the companion JSON files at runtime.
-- JavaScript datasets are loaded directly by the application.
-- Keep the JavaScript and JSON datasets synchronized when updating company or news records.
-- Careers portal counts represent employer portals, not available job vacancies.
+After configuration, redeploy the application and update the Supabase redirect allowlist with the production domain.
 
 ---
 
 ## ⚠️ Current Limitations
 
-Transparency matters. Here are the current implementation boundaries:
-
-| Feature | Current Status |
+| Functionality | Status |
 |---|---|
-| Interactive company map | Implemented |
-| Company search and filters | Implemented |
+| Interactive map | Implemented |
 | Company directory | Implemented |
-| Employer career links | 21 curated portals |
-| Company news panel | Implemented |
-| Email/password authentication | Supabase integration |
+| Company search and filters | Implemented |
+| Map and grid views | Implemented |
+| Employer career portals | 21 curated portals |
+| Company news | Implemented |
+| Supabase authentication | Integrated |
 | Google OAuth | Optional configuration |
-| Company submission persistence | Browser-session demonstration only |
-| Sponsored post persistence | Browser-session demonstration only |
-| Alert signup persistence | Browser-session demonstration only |
+| Company submission backend | Not implemented |
+| Sponsored post backend | Not implemented |
 | Payment integration | Not implemented |
-| Automated E2E testing | Not implemented |
+| Persistent job alerts | Not implemented |
+| Automated E2E tests | Not implemented |
 
-Company submissions, sponsored-post submissions, and alert signups are not persisted to a backend. Sponsored placement prices are illustrative examples only.
+Company submissions, sponsored posts, and alert signups currently operate as frontend demonstrations. They are not persisted to a server.
 
-External map tiles and the optional Google Fonts stylesheet require an internet connection. Leaflet libraries are bundled with the Vite application.
+Sponsored placement prices are examples only. There is no payment integration.
+
+External map tiles and the optional Google Fonts stylesheet require an internet connection. Leaflet libraries are bundled with Vite.
 
 ---
 
-## 🔮 Future Improvements
+## 🔮 Future Roadmap
 
-Potential directions for future development:
-
-- [ ] Backend-powered company data management.
-- [ ] Persistent company submissions.
-- [ ] Advanced location-based search.
-- [ ] Company profile enrichment.
-- [ ] Real-time job opportunity integration.
-- [ ] User bookmarks and saved companies.
-- [ ] Personalized job alerts.
+- [ ] Backend-powered company database.
 - [ ] Admin dashboard for company management.
+- [ ] Persistent company submissions.
+- [ ] Advanced company and location filters.
+- [ ] Company verification system.
+- [ ] Real job-opening integration.
+- [ ] Personalized job alerts.
+- [ ] Saved companies and bookmarks.
+- [ ] Company analytics dashboard.
 - [ ] Automated end-to-end testing.
-- [ ] Improved company verification and data freshness.
+- [ ] Improved data freshness and verification.
 
 ---
 
 ## 🎯 Project Vision
 
-The goal of North India Companies Map is to create a centralized discovery platform where users can explore companies, understand the regional business landscape, and access authentic employer career resources.
+The vision behind North India Companies Map is to create a centralized digital platform for exploring the regional business ecosystem.
 
-By combining interactive mapping, structured company information, and official recruitment portals, the project aims to bridge the gap between company discovery and career exploration.
+By combining geographical discovery, curated company information, and authentic employer career resources, the platform aims to help students, professionals, job seekers, and entrepreneurs discover companies and explore opportunities more efficiently.
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 Developed By
 
 **Er. Pankaj Kumar**
-
-Interested in Full Stack Development, Java, Artificial Intelligence, and building practical technology solutions.
 
 ---
 
 ## 📜 License
 
-This project is licensed under the **MIT License**.
-
-You are welcome to explore, learn from, and contribute to the project in accordance with the license terms.
+This project is licensed under the MIT License.
 
 ---
 
-### ⭐ Support the Project
+## ⭐ Support the Project
 
 If you find this project useful:
 
-- Give the repository a ⭐ on GitHub.
-- Share it with developers and job seekers.
-- Suggest improvements and report issues.
-- Contribute to making company discovery easier across North India.
+- ⭐ Star this repository.
+- 🔗 Share the live application.
+- 🐛 Report issues and suggest improvements.
+- 🤝 Contribute to the project.
 
-**Explore North India. Discover Companies. Find Opportunities.**
+### 🚀 Explore North India. Discover Companies. Find Opportunities.
 
-*Built with ❤️ by Er. Pankaj Kumar.*
+**Built with ❤️ by Er. Pankaj Kumar.**
+
+[🌐 Open Live Website](https://delhi-ncr-startup-map-phi.vercel.app/)
