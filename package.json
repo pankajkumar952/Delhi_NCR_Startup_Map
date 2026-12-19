@@ -1,0 +1,23 @@
+{
+  "name": "ncr-company-map",
+  "version": "1.0.0",
+  "description": "Interactive map of IT companies and MNCs in Delhi NCR",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite --host 0.0.0.0 --port 5174",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5",
+    "vitest": "^5.0.5"
+  },
+  "license": "MIT"
+}

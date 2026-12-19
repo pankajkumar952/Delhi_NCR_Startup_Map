@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>North India Startup Map &amp; Company Directory | Delhi NCR</title>
+  <meta name="description" content="Explore a curated directory of North India startups and companies. Discover Delhi NCR, Gurgaon, Noida and regional businesses by location, sector and stage.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="North India Companies Map">
+  <meta property="og:title" content="North India Startup Map &amp; Company Directory | Delhi NCR">
+  <meta property="og:description" content="Explore a curated directory of North India startups and companies. Discover Delhi NCR, Gurgaon, Noida and regional businesses by location, sector and stage.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="North India Startup Map &amp; Company Directory | Delhi NCR">
+  <meta name="twitter:description" content="Explore a curated directory of North India startups and companies. Discover Delhi NCR, Gurgaon, Noida and regional businesses by location, sector and stage.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📍%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Floating Top Navigation Toolbar Container -->
+  <header class="top-toolbar-container">
+    <!-- 1. Normal Main Toolbar (Exact Image 3) -->
+    <div class="top-toolbar" id="normal-toolbar">
+      <h1 class="brand-h1-wrap">
+        <a href="#" class="brand-badge" id="brand-logo-btn">
+          <span>📍</span> North India Companies Map
+        </a>
+      </h1>
+
+      <div class="search-wrapper">
+        <input type="search" id="q" class="search-input" placeholder="Search startups, sectors..." autocomplete="off" aria-label="Search startups and sectors">
+      </div>
+
+      <div class="toolbar-selects">
+        <select id="fType" class="filter-select" aria-label="Filter by type">
+          <option value="">All types</option>
+          <option value="startup">Startups</option>
+          <option value="unicorn">Unicorns</option>
+          <option value="it_company">IT Companies</option>
+          <option value="non_it">Non-IT Enterprises</option>
+          <option value="mnc">MNCs</option>
+          <option value="vc">VCs</option>
+        </select>
+
+        <select id="fArea" class="filter-select" aria-label="Filter by area">
+          <option value="">All areas</option>
+        </select>
+
+        <select id="fStage" class="filter-select" aria-label="Filter by stage">
+          <option value="">All stages</option>
+          <option value="Seed">Seed</option>
+          <option value="Pre-seed">Pre-seed</option>
+          <option value="Series A">Series A</option>
+          <option value="Series B">Series B</option>
+          <option value="Series C+">Series C+</option>
+          <option value="Unicorn">Unicorn</option>
+          <option value="Public / IPO">Public</option>
+          <option value="Bootstrapped">Bootstrapped</option>
+          <option value="Acquired">Acquired</option>
+        </select>
+
+        <select id="fSector" class="filter-select" aria-label="Filter by sector">
+          <option value="">All sectors</option>
+        </select>
+      </div>
+
+      <div class="view-toggle-capsule">
+        <button type="button" id="bMap" class="view-btn active">Map</button>
+        <button type="button" id="bGrid" class="view-btn">Grid</button>
+      </div>
+
+      <button type="button" id="bJobs" class="btn-jobs" aria-label="Find jobs through official career sites">
+        💼 <span id="jobs-count-text">Find jobs</span>
+      </button>
+
+      <button type="button" id="bSubmit" class="btn-submit">Submit</button>
+    </div>
+
+    <!-- 2. Hiring Expanded Toolbar (Exact Image 1) -->
+    <div class="hiring-toolbar-card" id="hiring-toolbar">
+      <div class="hiring-toolbar-top-row">
+        <a href="#" class="brand-badge" id="brand-logo-hiring-btn">
+          <span>📍</span> North India Companies Map
+        </a>
+
+        <div class="search-wrapper-hiring">
+          <input type="search" id="q-hiring" class="search-input-hiring" placeholder="Search startups, sectors, founders..." autocomplete="off" aria-label="Search hiring startups, sectors, and founders">
+        </div>
+
+        <div class="view-toggle-capsule">
+          <button type="button" id="bMap-hiring" class="view-btn active">Map</button>
+          <button type="button" id="bGrid-hiring" class="view-btn">Grid</button>
+        </div>
+
+        <button type="button" id="bHiringToggle" class="btn-hiring-active">
+          🔥 Hiring
+        </button>
+
+        <button type="button" id="bSignIn-hiring" class="btn-signin-nav">
+          Sign in
+        </button>
+      </div>
+
+      <!-- Filter employer career pages by broad job discipline -->
+      <div class="hiring-filter-rows">
+        <div class="filter-row">
+          <span class="filter-row-label">COMPANY FOCUS</span>
+          <div class="filter-pills-wrap" id="field-pills-group">
+            <button type="button" class="pill-btn" data-field="engineering">Engineering <span class="pill-count">0</span></button>
+            <button type="button" class="pill-btn" data-field="data_ai">Data &amp; AI <span class="pill-count">0</span></button>
+            <button type="button" class="pill-btn" data-field="product">Product <span class="pill-count">0</span></button>
+            <button type="button" class="pill-btn" data-field="design">Design <span class="pill-count">0</span></button>
+            <button type="button" class="pill-btn" data-field="sales">Sales &amp; Marketing <span class="pill-count">0</span></button>
+            <button type="button" class="pill-btn" data-field="ops">Operations <span class="pill-count">0</span></button>
+            <button type="button" class="pill-btn" data-field="other">Other <span class="pill-count">0</span></button>
+          </div>
+        </div>
+        <p class="career-filter-note">Filters group employers by company profile. Counts are career sites, not job openings or verified job categories.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Floating Sub-Toolbar Row: Sign In (left) and News (right) -->
+  <div class="sub-toolbar-row" id="sub-toolbar-row">
+    <div class="signin-btn-wrap" id="signin-btn-wrap">
+      <button type="button" class="btn-signin-floating" id="bSignIn">Sign in</button>
+    </div>
+    <button type="button" class="btn-news-floating" id="bNewsToggle">News <span class="news-count-badge">35</span></button>
+  </div>
+
+  <!-- Real-Time Interactive Sign-In Modal -->
+  <div class="signin-modal-backdrop" id="signin-modal-backdrop">
+    <div class="signin-modal-card">
+      <button type="button" class="modal-close-btn" id="btn-close-signin" aria-label="Close modal">✕</button>
+
+      <div class="signin-modal-header">
+        <div class="signin-logo-icon">📍</div>
+        <h2 id="auth-modal-title">Sign in to North India Companies Map</h2>
+        <p id="auth-modal-subtitle">Save bookmarked startups, track hiring roles, and submit new companies.</p>
+      </div>
+
+      <button type="button" class="btn-google-auth" id="btn-auth-google">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/></svg>
+        <span>Continue with Google</span>
+      </button>
+
+      <div class="auth-divider">
+        <span>or continue with email</span>
+      </div>
+
+      <form id="signin-form" class="auth-form">
+        <div class="form-group-auth" id="signup-name-group">
+          <label for="auth-name">Your Full Name</label>
+          <input type="text" id="auth-name" placeholder="Your name" class="auth-input" autocomplete="name">
+        </div>
+        <div class="form-group-auth">
+          <label for="auth-email">Email address</label>
+          <input type="email" id="auth-email" placeholder="name@example.com" required class="auth-input">
+        </div>
+        <div class="form-group-auth">
+          <label for="auth-password">Password</label>
+          <div class="auth-password-field">
+            <input type="password" id="auth-password" placeholder="At least 8 characters" minlength="8" required class="auth-input" autocomplete="current-password">
+            <button type="button" class="auth-password-toggle" id="btn-toggle-password" aria-label="Show password" aria-controls="auth-password" aria-pressed="false">
+              <svg class="password-eye-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+              <svg class="password-eye-off-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 3 18 18M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.9 5.2A10.8 10.8 0 0 1 12 5c6.4 0 10 7 10 7a15.7 15.7 0 0 1-3.1 3.8M6.2 6.2C3.5 8 2 12 2 12s3.6 7 10 7c1.2 0 2.3-.3 3.3-.7"/></svg>
+            </button>
+          </div>
+        </div>
+        <button type="submit" class="btn-auth-submit" id="btn-auth-submit">Sign in</button>
+      </form>
+
+      <div class="auth-footer-text">
+        <span id="auth-footer-msg">Don't have an account? <a href="#" id="auth-switch-mode">Sign up free</a></span>
+      </div>
+      <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Fullscreen Interactive Map Canvas -->
+  <div id="map"></div>
+
+  <!-- Directory Grid View -->
+  <main id="grid-view" aria-label="Tech Ecosystem Directory Grid">
+    <div class="grid-wrap">
+      <div class="grid-header-row">
+        <h2 class="grid-header-title">North India Company Directory</h2>
+        <span id="grid-count-summary" class="grid-count-summary">Showing all companies</span>
+      </div>
+      <div id="grid-cards-list" class="company-cards-grid"></div>
+    </div>
+  </main>
+
+  <!-- Latest News Rail (Right side, matching BangaloreStartupMap) -->
+  <aside class="news-card-rail" id="news-card-rail" aria-label="Latest NCR Tech News">
+    <div class="news-header">
+      <div class="news-header-title">
+        <span>Latest news</span>
+        <span class="live-news-tag"><span class="pulse-dot"></span> LIVE</span>
+      </div>
+      <button type="button" id="btn-close-news" class="news-close-btn" aria-label="Close News">×</button>
+    </div>
+    <ul class="news-list" id="news-list">
+      <!-- Injected via JS -->
+    </ul>
+    <div class="news-footer">
+      <span id="news-pagination-text">1–5 of 15</span>
+      <button type="button" class="btn-news-next" id="btn-next-news">Next</button>
+    </div>
+  </aside>
+
+  <!-- Bottom careers pill — collapses to this when the panel is hidden -->
+  <div class="bottom-roles-pill-wrap" id="bottom-roles-pill-wrap">
+    <div class="bottom-roles-pill" id="bottom-roles-pill">
+      <span class="live-dot-sm"></span>
+      <span>Find jobs</span>
+      <span class="roles-count-pill" id="bottom-roles-count">0</span>
+      <button type="button" class="roles-dismiss-btn" id="roles-dismiss-btn" aria-label="Dismiss">✕</button>
+    </div>
+  </div>
+
+  <!-- Official employer career pages panel (expandable from the pill) -->
+  <div class="live-roles-panel" id="live-roles-panel">
+    <div class="lrp-header">
+      <div class="lrp-title-row">
+        <span class="lrp-live-dot"></span>
+        <span class="lrp-title">Official Careers</span>
+        <span class="lrp-count-badge" id="lrp-count-badge">0 sites</span>
+      </div>
+      <div class="lrp-header-actions">
+        <span class="lrp-results-meta" id="lrp-results-meta">official employer pages</span>
+        <button type="button" class="lrp-minimize-btn" id="lrp-minimize-btn" title="Minimize panel">−</button>
+        <button type="button" class="lrp-close-btn" id="lrp-close-btn" title="Close panel" aria-label="Close live roles panel">✕</button>
+      </div>
+    </div>
+    <div class="lrp-ticker-wrap" id="lrp-ticker-wrap">
+      <!-- Injected by JS -->
+    </div>
+    <div class="lrp-footer" id="lrp-footer">
+      <button type="button" class="lrp-see-all-btn" id="lrp-see-all-btn">Search more jobs on LinkedIn ↗</button>
+      <span class="lrp-built-note">Openings are maintained by employers</span>
+    </div>
+  </div>
+
+  <!-- Job Alerts Popup Card (Matching Image 2 layout) -->
+  <div class="job-alerts-popup" id="job-alerts-popup">
+    <button type="button" class="alerts-close-btn" id="btn-close-alerts" aria-label="Close">✕</button>
+    <div class="alerts-tag-badge">DELHI NCR CIRCLE</div>
+    <h2 class="alerts-card-title">Startup jobs, fundraises &amp; news</h2>
+    <p class="alerts-card-subtitle">Curated for you, from the companies on this map.</p>
+
+    <form id="alerts-card-form" class="alerts-form">
+      <input type="text" id="alerts-position" class="alerts-input" placeholder="Your current position" required autocomplete="off" aria-label="Your current position">
+      <input type="text" id="alerts-company" class="alerts-input" placeholder="Startup you work at" required autocomplete="off" aria-label="Startup you work at">
+      <input type="email" id="alerts-email" class="alerts-input" placeholder="Email" required autocomplete="off" aria-label="Email address">
+      <button type="submit" class="btn-subscribe-alerts" id="btn-subscribe-alerts">Subscribe to NCR Circle</button>
+    </form>
+
+    <div class="alerts-card-footer">
+      Free · no spam · unsubscribe anytime
+    </div>
+  </div>
+
+  <!-- Floating Developer Card (Matching hyderabadstartupsmap.lol Image 3) -->
+  <div class="developer-floating-card" id="developer-floating-card">
+    <div class="dev-avatar-wrap">
+      <img src="assets/pankaj-kumar.jpg" alt="Er. Pankaj Kumar" class="dev-avatar-img">
+      <span class="dev-online-dot"></span>
+    </div>
+    <div class="dev-info-col">
+      <div class="dev-name-row">
+        <strong>Er. Pankaj Kumar</strong>
+        <span class="dev-status-badge">• Open to work</span>
+      </div>
+      <div class="dev-title-sub">Full-Stack Developer</div>
+    </div>
+    <div class="dev-actions-row">
+      <button type="button" class="btn-dev-portfolio" id="btn-open-portfolio">
+        <span class="btn-globe-icon">🌐</span> Portfolio
+      </button>
+      <button type="button" class="btn-dev-hire" id="btn-open-hire">
+        Hire me ↗
+      </button>
+      <button type="button" class="btn-dev-dismiss" id="btn-dismiss-dev" aria-label="Dismiss">✕</button>
+    </div>
+  </div>
+
+  <aside class="sponsor-strip" id="sponsor-strip" aria-label="Sponsored startup placements">
+    <button type="button" class="sponsor-slot sponsor-slot-flash" data-sponsored-plan="24-hour flash slot — ₹2,500">
+      <span aria-hidden="true">⚡</span>
+      <span>24-hour<br>flash slot</span>
+      <strong>₹2,500</strong>
+    </button>
+    <button type="button" class="sponsor-slot sponsor-slot-available" data-sponsored-plan="7-day sponsored post — ₹5,000">
+      <span>Promote<br>your startup</span>
+      <strong>₹5,000 / 7d</strong>
+    </button>
+    <button type="button" class="sponsor-slot sponsor-slot-available sponsor-slot-secondary" data-sponsored-plan="7-day sponsored post — ₹5,000">
+      <span>Promote<br>your startup</span>
+      <strong>₹5,000 / 7d</strong>
+    </button>
+    <button type="button" class="sponsor-strip-dismiss" id="btn-dismiss-sponsors" aria-label="Dismiss sponsored placements">×</button>
+  </aside>
+
+  <!-- Bottom Left Results Counter, Alerts & Built By Pill (Matching Image 1) -->
+  <div class="bottom-left-pill">
+    <div class="bottom-stats-row">
+      <button type="button" class="btn-get-alerts" id="btn-get-alerts">✉ Get job alerts</button>
+      <div class="results-badge-bubble">
+        <strong id="results-count" class="results-count-num">0</strong>
+        <span class="results-count-label">results</span>
+      </div>
+    </div>
+    <div class="built-by-pill" id="built-by-pill" title="Click to view developer portfolio">
+      Built by <strong>Er. Pankaj Kumar</strong>
+    </div>
+  </div>
+
+  <!-- Developer Portfolio Modal (Matching Image 2) -->
+  <div class="portfolio-modal-backdrop" id="portfolio-modal-backdrop">
+    <div class="portfolio-modal-container">
+      <button type="button" class="portfolio-modal-close" id="btn-close-portfolio" aria-label="Close portfolio">✕</button>
+
+      <!-- Top Navigation Tabs (Image 2) -->
+      <nav class="portfolio-nav-bar">
+        <div class="portfolio-nav-tabs">
+          <button type="button" class="p-nav-tab active" data-tab="home">Home</button>
+          <button type="button" class="p-nav-tab" data-tab="blogs">Blogs</button>
+          <button type="button" class="p-nav-tab" data-tab="projects">Projects</button>
+          <button type="button" class="p-nav-tab" data-tab="agents">Agents</button>
+          <button type="button" class="p-nav-tab" data-tab="lab">Lab</button>
+          <button type="button" class="p-nav-tab" data-tab="resume">Resume</button>
+        </div>
+        <button type="button" class="portfolio-theme-toggle" id="portfolio-theme-btn" aria-label="Toggle theme">☀️</button>
+      </nav>
+
+      <!-- Hero Heading (Image 2) -->
+      <div class="portfolio-hero-section">
+        <h2 class="portfolio-hero-title">I Love Building Products. &amp; Exploring Places</h2>
+        <p class="portfolio-hero-subtitle">
+          Engineering high-performance web systems and autonomous tools while living life on the move.
+        </p>
+
+        <!-- Status Badges (Image 2) -->
+        <div class="portfolio-badges-row">
+          <span class="p-badge-pill green"><span class="p-dot"></span> Open to Roles</span>
+          <span class="p-badge-pill">🛠️ Full-Stack &amp; Agents</span>
+          <span class="p-badge-pill">🧭 Nomad Mindset</span>
+        </div>
+      </div>
+
+      <!-- Bio Card (Image 2) -->
+      <div class="portfolio-bio-card">
+        <div class="bio-avatar-box">
+          <img src="assets/pankaj-kumar.jpg" alt="Er. Pankaj Kumar" class="bio-avatar-img">
+        </div>
+        <div class="bio-info-box">
+          <h2 class="bio-name">Hey Hi, I'm Er. Pankaj Kumar!</h2>
+          <p class="bio-role">Full Stack Software Engineer • Delhi NCR, India</p>
+          <div class="bio-email-pill" id="btn-copy-email" title="Click to copy email">
+            <span class="email-icon">✉️</span>
+            <span class="email-text" id="dev-email-text">hey@er-pankajkumar.in</span>
+            <button type="button" class="btn-copy-icon" aria-label="Copy email">📋</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social & Connect Grid (Image 2) -->
+      <div class="portfolio-links-grid">
+        <a href="mailto:hey@er-pankajkumar.in" class="p-grid-link">
+          <div class="p-grid-content">
+            <span class="p-link-icon">✉️</span>
+            <span class="p-link-name">Gmail</span>
+          </div>
+          <span class="p-link-arrow">↗</span>
+        </a>
+
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="p-grid-link">
+          <div class="p-grid-content">
+            <span class="p-link-icon">𝕏</span>
+            <span class="p-link-name">Twitter</span>
+          </div>
+          <span class="p-link-arrow">↗</span>
+        </a>
+
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="p-grid-link">
+          <div class="p-grid-content">
+            <span class="p-link-icon">💻</span>
+            <span class="p-link-name">Github</span>
+          </div>
+          <span class="p-link-arrow">↗</span>
+        </a>
+
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="p-grid-link">
+          <div class="p-grid-content">
+            <span class="p-link-icon">💼</span>
+            <span class="p-link-name">Linkedin</span>
+          </div>
+          <span class="p-link-arrow">↗</span>
+        </a>
+
+        <a href="#" class="p-grid-link" id="btn-view-resume">
+          <div class="p-grid-content">
+            <span class="p-link-icon">📄</span>
+            <span class="p-link-name">Resume</span>
+          </div>
+          <span class="p-link-arrow">↗</span>
+        </a>
+      </div>
+
+      <!-- Tech Stack Section (Matching Image 2) -->
+      <div class="portfolio-tech-stack-section" id="tech-stack-section">
+        <div class="tech-stack-header-row">
+          <div class="tech-stack-title-box">
+            <h3 class="tech-stack-heading">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              <span>Tech Stack</span>
+            </h3>
+            <p class="tech-stack-sub">Tools I reach for, hover to explore.</p>
+          </div>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="tech-stack-handle-link">@pankajkumar ↗</a>
+        </div>
+
+        <!-- Tech Category Filters -->
+        <div class="tech-category-tabs" id="tech-cat-tabs">
+          <button type="button" class="tech-cat-btn active" data-cat="all">All</button>
+          <button type="button" class="tech-cat-btn" data-cat="frontend">Frontend</button>
+          <button type="button" class="tech-cat-btn" data-cat="backend">Backend</button>
+          <button type="button" class="tech-cat-btn" data-cat="design">Design</button>
+          <button type="button" class="tech-cat-btn" data-cat="tools">Tools</button>
+        </div>
+
+        <!-- Tech Stack Pills with Colored Indicator Dots (Image 2) -->
+        <div class="tech-pills-container" id="tech-pills-container">
+          <span class="tech-pill" data-cat="frontend all"><span class="tech-dot dot-ts"></span> TypeScript</span>
+          <span class="tech-pill" data-cat="frontend backend all"><span class="tech-dot dot-js"></span> JavaScript</span>
+          <span class="tech-pill" data-cat="frontend all"><span class="tech-dot dot-react"></span> React</span>
+          <span class="tech-pill" data-cat="frontend backend all"><span class="tech-dot dot-next"></span> Next.js</span>
+          <span class="tech-pill" data-cat="frontend design all"><span class="tech-dot dot-tailwind"></span> Tailwind CSS</span>
+          <span class="tech-pill" data-cat="frontend design all"><span class="tech-dot dot-framer"></span> Framer Motion</span>
+          <span class="tech-pill" data-cat="backend all"><span class="tech-dot dot-node"></span> Node.js</span>
+          <span class="tech-pill" data-cat="backend all"><span class="tech-dot dot-python"></span> Python</span>
+          <span class="tech-pill" data-cat="backend all"><span class="tech-dot dot-express"></span> Express</span>
+          <span class="tech-pill" data-cat="backend all"><span class="tech-dot dot-postgres"></span> PostgreSQL</span>
+          <span class="tech-pill" data-cat="backend all"><span class="tech-dot dot-drizzle"></span> Drizzle ORM</span>
+          <span class="tech-pill" data-cat="backend all"><span class="tech-dot dot-supabase"></span> Supabase</span>
+          <span class="tech-pill" data-cat="backend all"><span class="tech-dot dot-redis"></span> Redis</span>
+          <span class="tech-pill" data-cat="backend tools all"><span class="tech-dot dot-trigger"></span> Trigger.dev</span>
+          <span class="tech-pill" data-cat="tools all"><span class="tech-dot dot-git"></span> Git</span>
+          <span class="tech-pill" data-cat="tools all"><span class="tech-dot dot-github"></span> GitHub</span>
+          <span class="tech-pill" data-cat="tools backend all"><span class="tech-dot dot-docker"></span> Docker</span>
+          <span class="tech-pill" data-cat="tools all"><span class="tech-dot dot-vercel"></span> Vercel</span>
+          <span class="tech-pill" data-cat="tools all"><span class="tech-dot dot-cursor"></span> Cursor</span>
+          <span class="tech-pill" data-cat="tools all"><span class="tech-dot dot-claude"></span> Claude Code</span>
+          <span class="tech-pill" data-cat="tools all"><span class="tech-dot dot-vscode"></span> VS Code</span>
+          <span class="tech-pill" data-cat="design tools all"><span class="tech-dot dot-figma"></span> Figma</span>
+        </div>
+        <div class="tech-striped-divider"></div>
+      </div>
+
+      <!-- Direct Hire Section -->
+      <div class="portfolio-hire-box" id="hire-box-container">
+        <h3 class="hire-box-title">Hire Er. Pankaj Kumar</h3>
+        <p class="hire-box-desc">Available for full-time engineering roles, technical co-founder opportunities, and select consulting contracts.</p>
+
+        <form id="portfolio-hire-form" class="p-hire-form">
+          <div class="p-hire-row">
+            <input type="text" id="hire-name" placeholder="Your Name or Company" required class="p-hire-input" aria-label="Your Name or Company">
+            <input type="email" id="hire-email" placeholder="Your Work Email" required class="p-hire-input" aria-label="Your Work Email">
+          </div>
+          <textarea id="hire-details" rows="3" placeholder="Tell me about the role, stack, or project..." required class="p-hire-textarea" aria-label="Project details or hiring inquiry"></textarea>
+          <button type="submit" class="btn-submit-hire-offer">Send Hiring Inquiry ↗</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Company Detail Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer-panel" id="drawer-panel" aria-label="Company Details">
+    <div class="drawer-top-banner">
+      <button type="button" id="btn-close-drawer" class="drawer-close" aria-label="Close">✕</button>
+      <div class="drawer-hero-row">
+        <div class="drawer-hero-logo" id="drawer-logo-container"></div>
+        <div>
+          <h2 class="drawer-company-title" id="drawer-company-name">Company Name</h2>
+          <p class="drawer-tagline" id="drawer-company-tagline">Tagline goes here</p>
+          <div class="drawer-badges-wrap" id="drawer-badges"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-content">
+      <div class="drawer-grid-stats">
+        <div class="stat-box">
+          <div class="stat-box-label">Hub / City</div>
+          <div class="stat-box-value" id="drawer-stat-loc">—</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-box-label">Stage</div>
+          <div class="stat-box-value" id="drawer-stat-stage">—</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-box-label">Sector</div>
+          <div class="stat-box-value" id="drawer-stat-sector">—</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-box-label">Team Size</div>
+          <div class="stat-box-value" id="drawer-stat-size">—</div>
+        </div>
+      </div>
+
+      <div id="drawer-founders-block">
+        <div class="drawer-field-label">Founders</div>
+        <p class="drawer-field-val" id="drawer-founders-val">—</p>
+      </div>
+
+      <div>
+        <div class="drawer-field-label">About</div>
+        <p class="drawer-field-val drawer-about-text" id="drawer-about-val">—</p>
+      </div>
+
+      <!-- Live Job Vacancies Feed Container -->
+      <div id="drawer-job-feed" class="drawer-job-feed"></div>
+
+      <div>
+        <div class="drawer-field-label drawer-tags-label">Tags</div>
+        <div class="drawer-tags-wrap" id="drawer-tags-val"></div>
+      </div>
+    </div>
+
+    <div class="drawer-actions-row">
+      <a href="#" target="_blank" rel="noopener noreferrer" id="drawer-site-link" class="btn-primary-link">Visit Website ↗</a>
+      <a href="#" target="_blank" rel="noopener noreferrer" id="drawer-jobs-link" class="btn-secondary-link">💼 Jobs ↗</a>
+    </div>
+  </aside>
+
+  <!-- Dedicated Submit a Startup View (Exact match to bangalorestartupmap.com/submit) -->
+  <section id="submit-page-view" aria-label="Submit a Startup">
+    <div class="submit-page-main">
+      <a href="#" class="back-link-sub" id="btn-all-startups-top">← All startups</a>
+
+      <div id="startup-submit-content">
+      <h2 class="submit-page-title">Submit a startup</h2>
+      <p class="submit-page-subtitle">
+        Know a North India company that should be on the map? Fill in what you know — only the name and a one-line description are required. We review every submission before it goes live.
+      </p>
+
+      <form id="submit-page-form" class="submit-real-form">
+        <div class="form-row-2col">
+          <div class="form-group">
+            <label for="page-sub-name" class="form-label">Company name<span class="required-star"> *</span></label>
+            <input type="text" id="page-sub-name" name="name" required maxlength="120" class="real-input" placeholder="e.g. Acme Tech">
+          </div>
+
+          <div class="form-group">
+            <label for="page-sub-website" class="form-label">Website</label>
+            <input type="url" id="page-sub-website" name="website" class="real-input" placeholder="https://…">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="page-sub-desc" class="form-label">One-line description<span class="required-star"> *</span><span class="form-label-hint">— what they do, in a sentence</span></label>
+          <input type="text" id="page-sub-desc" name="tagline" required maxlength="200" class="real-input" placeholder="e.g. Developer productivity platform powered by AI">
+        </div>
+
+        <div class="form-row-2col">
+          <div class="form-group">
+            <label for="page-sub-stage" class="form-label">Stage</label>
+            <select id="page-sub-stage" name="stage" class="real-select">
+              <option value="" disabled selected>Select a stage…</option>
+              <option value="Bootstrapped">Bootstrapped</option>
+              <option value="Pre-seed">Pre-seed</option>
+              <option value="Seed">Seed</option>
+              <option value="Series A">Series A</option>
+              <option value="Series B">Series B</option>
+              <option value="Series C+">Series C+</option>
+              <option value="Public">Public</option>
+              <option value="Acquired">Acquired</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="page-sub-email" class="form-label">Your email</label>
+            <input type="email" id="page-sub-email" name="email" class="real-input" placeholder="you@example.com">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="page-sub-hiring" class="form-label">Careers or jobs URL<span class="form-label-hint">— optional</span></label>
+          <input type="url" id="page-sub-hiring" name="jobs_url" maxlength="300" class="real-input" placeholder="https://yourcompany.com/careers">
+          <p class="form-help-text">
+            Link to where the roles are actually listed — your careers page, LinkedIn, Wellfound. Please don't send a Google Form: a real listing comes down when you close the role, so the link stops being wrong on its own.
+          </p>
+        </div>
+
+        <div class="form-actions-row">
+          <button type="submit" class="btn-submit-real">Submit startup</button>
+          <a href="#" id="btn-cancel-submit-page" class="cancel-link-sub">Cancel</a>
+        </div>
+      </form>
+
+      <!-- Bottom Areas and Sectors Reference (Exact BangaloreStartupMap) -->
+      <footer class="submit-page-footer">
+        <div class="footer-grid-2col">
+          <div>
+            <h2 class="footer-heading">Areas</h2>
+            <div class="footer-links-wrap" id="submit-area-pills">
+              <a href="#" class="footer-hub-link" data-area="Cyber City">DLF Cyber City</a>
+              <a href="#" class="footer-hub-link" data-area="Golf Course Road">Golf Course Road</a>
+              <a href="#" class="footer-hub-link" data-area="Sector 62">Sector 62, Noida</a>
+              <a href="#" class="footer-hub-link" data-area="Noida Expressway">Noida Expressway</a>
+              <a href="#" class="footer-hub-link" data-area="Udyog Vihar">Udyog Vihar</a>
+              <a href="#" class="footer-hub-link" data-area="Aerocity">Aerocity Delhi</a>
+              <a href="#" class="footer-hub-link" data-area="Connaught Place">Connaught Place</a>
+              <a href="#" class="footer-hub-link" data-area="Okhla">Okhla Industrial Area</a>
+              <a href="#" class="footer-hub-link" data-area="Sector 44">Sector 44 Gurugram</a>
+              <a href="#" class="footer-hub-link" data-area="Manesar">Manesar</a>
+              <a href="#" class="footer-hub-link" data-area="Nehru Place">Nehru Place</a>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Sectors</h2>
+            <div class="footer-links-wrap" id="submit-sector-pills">
+              <a href="#" class="footer-hub-link" data-sector="SaaS">SaaS</a>
+              <a href="#" class="footer-hub-link" data-sector="Deeptech">Deeptech</a>
+              <a href="#" class="footer-hub-link" data-sector="Fintech">Fintech</a>
+              <a href="#" class="footer-hub-link" data-sector="AI">AI</a>
+              <a href="#" class="footer-hub-link" data-sector="Consumer">Consumer</a>
+              <a href="#" class="footer-hub-link" data-sector="Healthtech">Healthtech</a>
+              <a href="#" class="footer-hub-link" data-sector="D2C">D2C</a>
+              <a href="#" class="footer-hub-link" data-sector="Edtech">Edtech</a>
+              <a href="#" class="footer-hub-link" data-sector="Logistics">Logistics</a>
+              <a href="#" class="footer-hub-link" data-sector="Gaming">Gaming</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom-nav">
+          <a href="#" id="btn-browse-all-link">Browse all startups →</a>
+          <a href="#" id="btn-back-map-bottom">← Back to the map</a>
+          <a href="https://entrackr.com/tag/delhi-ncr/" target="_blank" rel="noopener noreferrer">Delhi NCR funding news →</a>
+        </div>
+      </footer>
+      </div>
+
+      <section id="sponsored-post-view" aria-labelledby="sponsored-post-title">
+        <a href="#" class="back-link-sub" id="btn-back-to-startup-submit">← Submit a startup instead</a>
+        <h2 class="submit-page-title" id="sponsored-post-title">Promote your startup</h2>
+        <p class="submit-page-subtitle">Choose a placement and share the details of the post you would like to promote.</p>
+        <p class="sponsored-post-disclaimer">
+          Example rates only. This demo is not connected to a submission, payment, or publishing service; posts are not saved or published.
+        </p>
+        <form id="sponsored-post-form" class="submit-real-form">
+          <div class="form-group">
+            <label for="sponsored-placement" class="form-label">Selected placement</label>
+            <input type="text" id="sponsored-placement" name="placement" class="real-input" readonly>
+          </div>
+          <div class="form-row-2col">
+            <div class="form-group">
+              <label for="sponsored-company-name" class="form-label">Company name<span class="required-star"> *</span></label>
+              <input type="text" id="sponsored-company-name" name="company" required maxlength="120" class="real-input" autocomplete="organization">
+            </div>
+            <div class="form-group">
+              <label for="sponsored-company-website" class="form-label">Company website</label>
+              <input type="url" id="sponsored-company-website" name="website" class="real-input" placeholder="https://…">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="sponsored-post-headline" class="form-label">Post headline<span class="required-star"> *</span></label>
+            <input type="text" id="sponsored-post-headline" name="headline" required maxlength="100" class="real-input" placeholder="A short headline for your post">
+          </div>
+          <div class="form-group">
+            <label for="sponsored-post-copy" class="form-label">Post details<span class="required-star"> *</span></label>
+            <textarea id="sponsored-post-copy" name="copy" required maxlength="600" class="real-input sponsored-copy-input" placeholder="Describe what you would like to promote"></textarea>
+          </div>
+          <div class="form-row-2col">
+            <div class="form-group">
+              <label for="sponsored-post-link" class="form-label">Destination link</label>
+              <input type="url" id="sponsored-post-link" name="link" class="real-input" placeholder="https://…">
+            </div>
+            <div class="form-group">
+              <label for="sponsored-contact-email" class="form-label">Contact email<span class="required-star"> *</span></label>
+              <input type="email" id="sponsored-contact-email" name="email" required class="real-input" autocomplete="email" placeholder="you@example.com">
+            </div>
+          </div>
+          <div class="form-actions-row">
+            <button type="submit" class="btn-submit-real">Submit sponsored post</button>
+          </div>
+          <p id="sponsored-post-status" class="sponsored-post-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </section>
+
+  <!-- Company and news data are exposed as globals for the application module. -->
+  <script type="module" src="/data/companies.js"></script>
+  <script type="module" src="/data/news.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+export const CAREER_SOURCES = [
+  { company: 'Google', companySlugs: ['google-india'], location: 'Gurugram', url: 'https://www.google.com/about/careers/applications/jobs/results/?location=India' },
+  { company: 'Microsoft', companySlugs: ['microsoft-india'], location: 'Gurugram and Delhi', url: 'https://careers.microsoft.com/v2/global/en/home.html' },
+  { company: 'Adobe', companySlugs: ['adobe-india'], location: 'Noida', url: 'https://careers.adobe.com/us/en' },
+  { company: 'Samsung', companySlugs: ['samsung-rnd'], location: 'Noida', url: 'https://sec.wd3.myworkdayjobs.com/Samsung_Careers' },
+  { company: 'HCLTech', companySlugs: ['hcltech'], location: 'Noida', url: 'https://careers.hcltech.com/' },
+  { company: 'Nagarro', companySlugs: ['nagarro'], location: 'Gurugram', url: 'https://www.nagarro.com/en/careers' },
+  { company: 'GlobalLogic', companySlugs: ['globallogic'], location: 'Noida', url: 'https://www.globallogic.com/careers/' },
+  { company: 'Wipro', companySlugs: ['wipro-gurugram'], location: 'Gurugram', url: 'https://careers.wipro.com/' },
+  { company: 'Oracle', companySlugs: ['oracle-india'], location: 'Gurugram', url: 'https://careers.oracle.com/en/sites/jobsearch' },
+  { company: 'SAP', companySlugs: ['sap-india'], location: 'Gurugram', url: 'https://jobs.sap.com/en/' },
+  { company: 'Deloitte', companySlugs: ['deloitte-india'], location: 'Gurugram', url: 'https://www.deloitte.com/in/en/careers.html' },
+  { company: 'EY', companySlugs: ['ey-india'], location: 'Delhi NCR', url: 'https://www.ey.com/en_in/careers' },
+  { company: 'KPMG', companySlugs: ['kpmg-india'], location: 'Gurugram', url: 'https://kpmg.com/in/en/careers.html' },
+  { company: 'PwC', companySlugs: ['pwc-india'], location: 'Gurugram', url: 'https://www.pwc.in/careers.html' },
+  { company: 'Capgemini', companySlugs: ['capgemini-india'], location: 'Noida', url: 'https://www.capgemini.com/in-en/careers/' },
+  { company: 'Airtel', companySlugs: ['bharti-airtel'], location: 'Delhi', url: 'https://careers.airtel.com/' },
+  { company: 'MakeMyTrip', companySlugs: ['makemytrip'], location: 'Gurugram', url: 'https://careers.makemytrip.com/' },
+  { company: 'Eternal (Zomato and Blinkit)', companySlugs: ['zomato', 'blinkit'], location: 'Gurugram', url: 'https://www.eternal.com/careers/' },
+  { company: 'Pine Labs', companySlugs: ['pine-labs'], location: 'Noida', url: 'https://www.pinelabs.com/careers' },
+  { company: 'CARS24', companySlugs: ['cars24'], location: 'Gurugram', url: 'https://careers.cars24.com/' },
+  { company: 'Hero MotoCorp', companySlugs: ['hero-motocorp-hq-gurugram'], location: 'Gurugram', url: 'https://www.heromotocorp.com/en-in/company/careers/career-overview.html' }
+];

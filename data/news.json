@@ -1,0 +1,72 @@
+[
+  {
+    "id": "news-1",
+    "title": "Blinkit parent Zomato reports 120% YoY surge in quick commerce GOV, expands dark stores across NCR",
+    "source": "Entrackr",
+    "time": "1d ago",
+    "category": "Growth",
+    "company": "Blinkit",
+    "domain": "blinkit.com",
+    "url": "https://entrackr.com"
+  },
+  {
+    "id": "news-2",
+    "title": "Pine Labs prepares for $1B domestic IPO on NSE & BSE after regulatory approval",
+    "source": "Economic Times",
+    "time": "2d ago",
+    "category": "IPO",
+    "company": "Pine Labs",
+    "domain": "pinelabs.com",
+    "url": "https://economictimes.indiatimes.com"
+  },
+  {
+    "id": "news-3",
+    "title": "PhysicsWallah closes $210M funding round led by Hornbill Capital at $2.8B valuation",
+    "source": "Business Standard",
+    "time": "3d ago",
+    "category": "Funding",
+    "company": "PhysicsWallah (PW)",
+    "domain": "pw.live",
+    "url": "https://www.business-standard.com"
+  },
+  {
+    "id": "news-4",
+    "title": "Urban Company logs record full-year operational profitability across India home-services",
+    "source": "LiveMint",
+    "time": "4d ago",
+    "category": "Earnings",
+    "company": "Urban Company",
+    "domain": "urbancompany.com",
+    "url": "https://www.livemint.com"
+  },
+  {
+    "id": "news-5",
+    "title": "Peak XV Partners leads $15M Series A in Gurugram-based sovereign AI agent lab",
+    "source": "Inc42",
+    "time": "5d ago",
+    "category": "Funding",
+    "company": "Peak XV Partners",
+    "domain": "peakxv.com",
+    "url": "https://inc42.com"
+  },
+  {
+    "id": "news-6",
+    "title": "boAt parent Imagine Marketing files draft papers for upcoming public market debut",
+    "source": "Moneycontrol",
+    "time": "6d ago",
+    "category": "IPO",
+    "company": "boAt (Imagine Marketing)",
+    "domain": "boat-lifestyle.com",
+    "url": "https://www.moneycontrol.com"
+  },
+  {
+    "id": "news-7",
+    "title": "Battery Smart expands EV battery swapping infrastructure to 1,000+ stations in Delhi NCR",
+    "source": "YourStory",
+    "time": "1w ago",
+    "category": "Expansion",
+    "company": "Battery Smart",
+    "domain": "batterysmart.in",
+    "url": "https://yourstory.com"
+  }
+]
