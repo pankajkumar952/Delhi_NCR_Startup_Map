@@ -12,4 +12,4 @@ jobs:
 
     steps:
       - name: Ping website
-        run: curl -L --fail --silent --show-error ""
+        run: curl -L --fail --silent --show-error "https://delhi-ncr-startup-map-phi.vercel.app/"
